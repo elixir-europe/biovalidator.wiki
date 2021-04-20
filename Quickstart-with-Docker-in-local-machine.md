@@ -6,6 +6,7 @@ docker pull quay.io/ebi-ait/biovalidator:1.0.0
 
 ## Running in local environment
 BioValidator can be run in two modes, either as a server or onetime script by providing schema and json as arguments.
+
 Run in server mode
 ```shell
 docker run -p 3020:3020 -d quay.io/ebi-ait/biovalidator:1.0.0 --server
