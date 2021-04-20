@@ -1,6 +1,16 @@
-Onetime validation script
-========================
+## Pull from registry
+BioValidator Docker image is stored in [quay.io](https://quay.io/repository/ebi-ait/biovalidator). It can be pulled into local environment by
+```shell
+docker pull quay.io/ebi-ait/biovalidator:1.0.0
+```
 
-
-Running as a server
-===================
+## Running in local environment
+BioValidator can be run in two modes, either as a server or onetime script by providing schema and json as arguments.
+Run in server mode
+```shell
+docker run -p 3020:3020 -d quay.io/ebi-ait/biovalidator:1.0.0 --server
+```
+Run in onetime mode
+```shell
+docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema /path/to/schema.json --json /path/to/json.json
+```
