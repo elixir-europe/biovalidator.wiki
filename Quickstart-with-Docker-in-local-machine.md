@@ -15,3 +15,10 @@ Run in onetime mode
 ```shell
 docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema /path/to/schema.json --json /path/to/json.json
 ```
+
+If you want an example schema, json to test the validator, you can clone this repository and use provided examples
+```
+git clone https://github.com/elixir-europe/biovalidator.git
+cd biovalidator
+docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema=./examples/schemas/test-schema.json --json=./examples/objects/test-schema-valid.json
+```
