@@ -1,5 +1,5 @@
 1) Make sure you have Docker available in your local machine
-2) Clone and move to the repository directory (alternatively, you can download the repository from [here](https://github.com/elixir-europe/biovalidator/archive/refs/heads/dev.zip))
+2) Clone the repository (alternatively, you can download the repository from [here](https://github.com/elixir-europe/biovalidator/archive/refs/heads/dev.zip))
 ```
 git clone https://github.com/elixir-europe/biovalidator.git
 ```
