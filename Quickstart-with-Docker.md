@@ -13,5 +13,5 @@ docker pull quay.io/ebi-ait/biovalidator:1.0.0
 ```
 5) Run using given examples in the repository
 ```
-docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema=./examples/schemas/test-schema.json --json=./examples/objects/test-schema-valid.json
+docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema ./examples/schemas/test-schema.json --json ./examples/objects/test-schema-valid.json
 ```
