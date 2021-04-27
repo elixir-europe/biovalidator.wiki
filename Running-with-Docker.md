@@ -20,5 +20,5 @@ If you want an example schema, json to test the validator, you can clone this re
 ```
 git clone https://github.com/elixir-europe/biovalidator.git
 cd biovalidator
-docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema=./examples/schemas/test-schema.json --json=./examples/objects/test-schema-valid.json
+docker run quay.io/ebi-ait/biovalidator:1.0.0 --schema ./examples/schemas/test-schema.json --json ./examples/objects/test-schema-valid.json
 ```
